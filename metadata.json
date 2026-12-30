@@ -1,0 +1,6 @@
+{
+  "name": "GoldBot Calc",
+  "description": "Калькулятор стоимости Telegram-бота по продаже голды Standoff 2 с выбором механик и анимациями начисления цены.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
